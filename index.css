@@ -22,7 +22,7 @@ border-radius: 5px;
 h3 {
     color: #EEEEEE;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-style: bold;
+    font-weight: bold;
     font-size: 25px;
 }
 
@@ -48,4 +48,5 @@ button {
     width: 100px;
     height: 45px;
     font-size: 18px;
+    font-weight: bold;
 }
